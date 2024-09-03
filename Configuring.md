@@ -33,5 +33,5 @@ The whitelist takes item identifiers, formatted as `mod:id`. You can see these i
 
 ***
 
-### Time Key Format
+## Time Key Format
 Time keys are used in message and command sections to send messages or commands x amount of time before the clear goes off. Time keys are formatted like so: ##-hour(s), ##-minute(s), or ##-second(s). Examples of valid time keys are: `1-minute`, `1-hour`, `5-minutes`, `600-seconds`. Time keys cannot include more than one time measurement. `on-clear` is used for when the clear goes off.
