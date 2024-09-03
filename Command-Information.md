@@ -1,0 +1,1 @@
+NeoClear has a single command to reload the config or force a clear. The permission `neoclear.reload` gives access to `/neoclear reload`, and `neoclear.clear` gives access to `/neoclear clear [type]`. `[type]` is the name of the schedule to force clear. `[type]` also supports "all" as an argument, force clearing from every existing schedule.
