@@ -53,6 +53,7 @@ ClearTypeRegistry.register("BOAT", BoatClearType.class);
 
 Now our `BOAT` clear type is done! To use this type, you'd set the `type` in the config to `BOAT`. The whitelist uses the boat's item identifier, just like the Item clear type.
 
+***
 
 ### All Put Together
 If you're actually interested in this clear type, for some reason, here's the full class:
@@ -101,3 +102,4 @@ public class BoatClearType extends ClearType<BoatEntity> {
 }
 
 ```
+***
