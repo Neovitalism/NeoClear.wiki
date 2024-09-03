@@ -19,7 +19,7 @@
 ### COBBLEMON
 The COBBLEMON clear type is specific to Cobblemon pokémon entities. Certain pokémon will never clear, such as busy pokémon (those in battle, etc.), owned pokémon, pokémon in pastures, and those marked persistent.
 
-The whitelist takes Cobblemon specs. Any specs in pokegive, pokeedit, etc. are supported. The default config will not wipe any shiny, ultra beasts, or legendary pokémon.
+The whitelist takes Cobblemon specs. Any specs in pokegive, pokeedit, etc. are supported. You can also whitelist pokémon entities with command tags, like so: `tag:outbreak_spawned`. The default config will not wipe any shiny, ultra beasts, or legendary pokémon.
 
 ### ENTITY
 The ENTITY clear type is specific to living entities (non-living entities like minecarts, boats, armour stands, arrows, and item frames are not cleared), and works with modded entities. The ENTITY clear type will not clear pokémon entities or Taterzens NPCs automatically. Certain entities are never cleared, such as entities with a nametag or those marked persistent.
